@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Müzik Kumandası</string>
+    <string name="title_activity_main">Müzik Kumandası</string>
+    <string name="package_name">app.muzikkumanda.remote</string>
+    <string name="custom_url_scheme">app.muzikkumanda.remote</string>
+</resources>

@@ -1,0 +1,6 @@
+kurulum/
+*.exe
+*.apk
+spotify-ble-remote/target/
+phone-app/node_modules/
+phone-app/dist/

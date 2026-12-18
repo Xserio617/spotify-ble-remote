@@ -1,0 +1,8 @@
+[package]
+name = "spotify-ble-remote"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+windows = { version = "0.101.0", features = ["Foundation", "Foundation_Collections", "Devices_Bluetooth", "Devices_Bluetooth_GenericAttributeProfile", "Storage_Streams", "Media_Control", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Threading", "Win32_System_Console", "Win32_Security"] }
+windows-core = "0.101.0"
